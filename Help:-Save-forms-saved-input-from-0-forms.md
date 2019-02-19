@@ -7,5 +7,7 @@ This happens because only forms with "relevant" fields are saved, i.e. fields th
 
 - have a `name`
 - have a value
+- are not `disabled` or `readonly`
+- are not `<input type=hidden>`
 
 If you think that the input from your form should have been saved, consider [opening an issue](../issues)
