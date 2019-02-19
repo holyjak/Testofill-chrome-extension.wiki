@@ -5,7 +5,7 @@ You invoked "Save form(s)" on a form and expected it to be saved in Testofill's 
 
 This happens because only forms with "relevant," user-editable fields are saved, i.e. fields that:
 
-- have a `name`
+- have a `name` or `id`
 - have a value
 - are not `disabled` or `readonly`
 - are not `<input type=hidden>`
