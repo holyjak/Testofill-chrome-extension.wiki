@@ -3,7 +3,7 @@ You invoked "Save form(s)" on a form and expected it to be saved in Testofill's 
 > Input from 0 forms has been saved [...]
 > (See console log for details)
 
-This happens because only forms with "relevant" fields are saved, i.e. fields that:
+This happens because only forms with "relevant," user-editable fields are saved, i.e. fields that:
 
 - have a `name`
 - have a value
