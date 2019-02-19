@@ -1,4 +1,4 @@
-You invoked "Save form(s)" and expected it to be saved but instead got notified that
+You invoked "Save form(s)" on a form and expected it to be saved in Testofill's options but instead got notified that
 
 > Input from 0 forms has been saved [...]
 > (See console log for details)
